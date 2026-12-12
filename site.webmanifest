@@ -1,0 +1,1 @@
+{ "name": "Payleft", "short_name": "Payleft", "icons": [{ "src": "img/icon.png", "sizes": "512x512", "type": "image/png" }], "theme_color": "#fbf6ee", "background_color": "#fbf6ee", "display": "browser" }

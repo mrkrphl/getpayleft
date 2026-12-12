@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrkrphl.github.io/getpayleft/sitemap.xml
